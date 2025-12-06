@@ -1,0 +1,20 @@
+Partition 0
+2
+3
+4
+6
+Partition 1
+1
+2
+2
+2
+Partition 2
+1
+5
+10
+10
+Partition 3
+1
+2
+2
+2

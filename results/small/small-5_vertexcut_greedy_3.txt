@@ -1,0 +1,12 @@
+Partition 0
+2
+4
+5
+Partition 1
+2
+3
+3
+Partition 2
+1
+2
+2
